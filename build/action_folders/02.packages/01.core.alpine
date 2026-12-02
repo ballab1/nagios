@@ -4,6 +4,7 @@ declare -a PKGS=( findutils
                   mysql-client
                   openssh-client
                   librdkafka
+                  rrdtool
                   sudo
                   ttf-dejavu
                   unzip

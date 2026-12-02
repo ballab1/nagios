@@ -3,7 +3,7 @@
 export IFS=$'\t\n '
 
 
-# prevent:  "#warning redirecting incorrect #include <sys/poll.h> to <poll.h>" 
+# prevent:  "#warning redirecting incorrect #include <sys/poll.h> to <poll.h>"
 echo '#include <poll.h>' > /usr/include/sys/poll.h
 
 
@@ -48,4 +48,4 @@ rm -rf "${NAGIOS['etc']}"/*
 
 
 # put copy of rrdtool where PHP can access it
-cp $(which rrdtool) "${NAGIOS['home']}/bin/"
+cp "$(which rrdtool)" "${NAGIOS['home']}/bin/"
